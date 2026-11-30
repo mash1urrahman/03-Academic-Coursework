@@ -18,6 +18,8 @@ This repository documents the core and advanced undergraduate coursework complet
 
 ## 🧬 1. Molecular Biology, Genetics & Cancer Biology
 
+![Molecular Biology, Genetics & Cancer Biology](1.%20Molecular%20Biology%2C%20Genetics%20%26%20Cancer%20Biology%20%28BBT%20424%2C%20BBT317%2C%20BBT312%2C%20BBT318%29.jpg)
+
 | Course Code | Course Title | Core Syllabus Topics & Analytical Scope | Key Learning Outcomes |
 | :---: | :--- | :--- | :--- |
 | **`BBT 424`** | **Virology & Oncology** | Hallmarks of cancer; oncogenes (`RAS`, `MYC`) & tumor suppressors (`TP53`, `RB1`); `RTK–RAS–MAPK`, `PI3K–AKT–mTOR`, `WNT/β-catenin` & `TGF-β` signaling; Warburg metabolic reprogramming; angiogenesis (`VEGF`), `EMT` & metastasis; cancer epigenetics (DNA methylation, histone modifications, `MSI`/`MMR` defects); oncogenic viruses (`HBV/HBx`, `HPV`, `EBV`) & oncolytic virotherapy. | Mechanistic understanding of multistep tumorigenesis, genomic/epigenetic instability, and viral oncogenesis. |
@@ -28,6 +30,8 @@ This repository documents the core and advanced undergraduate coursework complet
 ---
 
 ## ⚗️ 2. Biochemistry, Enzymology & Human Physiology
+
+![Biochemistry, Enzymology & Human Physiology](2.%20Biochemistry%2C%20Enzymology%20%26%20Human%20Physiology%20%28BBT%20314%2C%20BIO201%2C%20BBT315%2C%20BBT335%2C%20BBT221%2C%20BBT417%20%26%20BBT423%29.jpg)
 
 | Course Code | Course Title | Core Syllabus Topics & Analytical Scope | Key Learning Outcomes |
 | :---: | :--- | :--- | :--- |
@@ -40,6 +44,8 @@ This repository documents the core and advanced undergraduate coursework complet
 
 ## 🔬 3. Biotechnology, Immunology & Microbiology
 
+![Biotechnology, Immunology & Microbiology](3.%20Biotechnology%2C%20Immunology%20%26%20Microbiology%20%28BBT415%2C%20BBT418%2C%20BBT413%2C%20BBT316%2C%20BIO202%2C%20BIO103%20%26%20BBT422%29.jpg)
+
 | Course Code | Course Title | Core Syllabus Topics & Analytical Scope | Key Learning Outcomes |
 | :---: | :--- | :--- | :--- |
 | **`BBT 415`** | **Molecular Biotechnology** | Cloning & expression vectors (`pBR322`, `pUC19`, `BAC/YAC`, `Ti`); `cDNA` libraries, `qPCR` (`TaqMan`/`SYBR`), `NGS`/`RNA-Seq`; recombinant protein optimization; hybridoma monoclonal antibodies, Southern blotting, `RFLP`/`AFLP`; `siRNA`/antisense therapeutics & industrial bioreactor fermentation. | Applied command of recombinant expression platforms, molecular diagnostics, and bioprocess engineering. |
@@ -51,6 +57,8 @@ This repository documents the core and advanced undergraduate coursework complet
 ---
 
 ## 💻 4. Bioinformatics, Biostatistics, Chemistry & Research Methodology
+
+![Bioinformatics, Biostatistics, Chemistry & Research Methodology](4.%20Bioinformatics%2C%20Biostatistics%2C%20Chemistry%20%26%20Research%20Methodology%20%28BBT422%2C%20BBT416%2C%20BBT230%2C%20BUS172%2C%20MAT125%2C%20CHE101%2C%20CHE201%2C%20CHE202%2C%20CHE203%29.jpg)
 
 | Course Code | Course Title | Core Syllabus Topics & Analytical Scope | Key Learning Outcomes |
 | :---: | :--- | :--- | :--- |
